@@ -1,0 +1,44 @@
+.card-item {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   background-color: white;
+   border-radius: 8px;
+   padding: 8px 12px;
+   margin-bottom: 8px;
+   box-shadow: 0 1px 4px rgba(9, 30, 66, 0.25); /* Sombra sutil */
+   cursor: pointer;
+   border: 1px solid transparent;
+   transition: rotate 0.2s ease, box-shadow 0.2s ease;
+   user-select: none;
+   font-size: 14px;
+   color: #172b4d;
+}
+
+.card-item:hover {
+   background-color: #ffff;
+   border-color: #0079bf;   
+}
+
+.delete-btn {    
+  border: 2px solid #000;
+  border-radius: 50%;
+  padding: 8px 10px;
+  scale: 0.9;
+  transition: scale 0.2s;
+  
+  &:hover {      
+      border-color: #0019bf;
+      scale: 1;
+  }
+
+  span {
+   font-size: 10px;
+  }
+}
+
+
+.input-card {  
+   padding: 5px;
+   border-radius: 5px;
+}
